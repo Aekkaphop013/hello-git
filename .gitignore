@@ -1,0 +1,6 @@
+search.txt
+node_modules/
+dist/
+*.exe
+*.log
+.DS_Store
